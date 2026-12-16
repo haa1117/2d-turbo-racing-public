@@ -34,6 +34,8 @@ Flutter · Dart · Firebase · Custom Canvas Rendering (no game engine)
   <a href="https://apps.apple.com/au/app/turbo-racing-arcade-car-game/id6764758733"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white" /></a>
 </p>
 
+A browser demo of the race is also available: [open the web demo](https://fw-global-orpin.vercel.app/demos/2d-turbo-racing/race/index.html).
+
 ## Product at a Glance
 
 | | |
